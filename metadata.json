@@ -1,0 +1,6 @@
+{
+  "name": "ColoniaCare",
+  "description": "Aplicación veterinaria para el registro, fotografía, exportación y sincronización de intervenciones CER/TNR en colonias felinas.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
